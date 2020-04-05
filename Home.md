@@ -1,7 +1,7 @@
 # Welcome to the Paper Duck
 
 
-## First To The Key
+## 1. First To The Key (15 minutes) - Sequential Coding, Looping
 This is a quick **15 minutes** game to introduce the basic concept of programming as well as the game play. 
 
 ### What Will They Learn
