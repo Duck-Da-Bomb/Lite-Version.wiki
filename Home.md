@@ -2,7 +2,7 @@
 
 
 ## 1. First To The Key (15 minutes) - Sequential Coding, Looping
-This is a quick **15 minutes** game to introduce the basic concept of programming as well as the game play. 
+This is a quick **15 minutes** game to introduce the basic concept of programming as well as the gameplay. 
 
 ### What Will They Learn
 Sequential coding, Looping/multiplication 
@@ -28,6 +28,9 @@ To win the game, the duck would race and be the first to reach the base.
 If the player has no experience in multiplication, the loop card can be used as an introduction to it. 
 
 
+## 2. Hail To The King (25 minutes)
 
 
+### What Will They Learn
+Sequential coding, Looping/multiplication 
 
