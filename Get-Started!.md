@@ -27,10 +27,5 @@ To win the game, the duck would race and be the first to reach the base.
 ### Tips
 If the player has no experience in multiplication, the loop card can be used as an introduction to it. 
 
-## 2. Hail To The King (25 minutes)
-A 2 players game where 
-
-### What Will They Learn
-Sequential coding, Looping/multiplication 
 
 
