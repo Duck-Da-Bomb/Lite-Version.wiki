@@ -10,7 +10,8 @@ The level definitions below are offered to help you easily get started.
 1. Take out **"Move 2 steps"** card for each player as the first card.
 2. Shuffle and place the cards **upwards** in position that all players can reach.
 3. Always reveal **4 cards on table** from the deck. 
-4. Each players take turn to **choose their 2 cards on the table per turn** till they have **5 cards on hand**. 
+4. Each players take turn to **choose their 2 cards on the table per turn** till they have **5 cards on hand**.
+5. Max cards on hand: **5 cards**.  
 5. Each player will control one mini character as the duck. 
 6. To move the duck, the player will use the cards to instruct the duck accordingly. 
 7. The player can place the bombs if bomb card is used.
