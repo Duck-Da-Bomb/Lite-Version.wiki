@@ -6,7 +6,7 @@ The level definitions below are offered to help you easily get started.
 [L2.     Elementary](https://github.com/Duck-Da-Bomb/Paper-Duck/wiki/L2.-Elementary)
 ***
 
-## Basic Card Rules
+## Basic Game Rules
 1. Take out **"Move 2 steps"** card for each player as the first card.
 2. Shuffle and place the cards **upwards** in position that all players can reach.
 3. Always reveal **4 cards on table** from the deck. 
