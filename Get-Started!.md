@@ -1,6 +1,3 @@
-# Welcome onboard to the Duck Da Bomb family!
-The level definitions below are offered to help you easily get started.
-
 # A1. Beginner 
 (15 minutes)
 (This is a quick **15 minutes** game to introduce the basic concept of programming as well as the gameplay.)
