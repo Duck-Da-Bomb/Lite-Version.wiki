@@ -1,16 +1,18 @@
-# Welcome to the Paper Duck
+# Welcome onboard to the Duck Da Bomb family!
+The level definitions below are offered to help you easily get started.
 
+# A1. Beginner 
+(15 minutes)
+(This is a quick **15 minutes** game to introduce the basic concept of programming as well as the gameplay.)
+***
+## What Will They Learn
+Sequential coding, Looping/multiplication.
 
-## 1. First To The Key (15 minutes) - Sequential Coding, Looping
-This is a quick **15 minutes** game to introduce the basic concept of programming as well as the gameplay. 
-
-### What Will They Learn
-Sequential coding, Looping/multiplication 
-
-### How to Win
+## How to Win
+### First To The Key
 To win the game, the duck would race and be the first to reach the base.
 
-### Setting Up The Game 
+## Setting Up The Game 
 1. Layout the game tiles as below where the ducks are on one end while the base is on the other end.  
 2. Remove these cards from the deck
 * If/Else Cards
@@ -33,4 +35,5 @@ A 2 players game where
 
 ### What Will They Learn
 Sequential coding, Looping/multiplication 
+
 
