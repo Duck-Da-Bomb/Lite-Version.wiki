@@ -21,5 +21,5 @@ The level definitions below are offered to help you easily get started.
 
 ### Tips* 
 * Bomb can as an obstacle.
-* User bomb can trigger opponent's **one** bomb. 
+* User bomb can trigger opponent's **one** bomb that is next to it. 
 * If there isnt any thing to represent as bombs, use a pencil to indicated bomb placed. Easer when it is tigger. Take note to use different colours to represent players bombs. 
