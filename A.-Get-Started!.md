@@ -1,9 +1,8 @@
 # Welcome onboard to the Duck Da Bomb family!
 The level definitions below are offered to help you easily get started.
 
-L1. 	Beginner
-L2.     Elementary
-
+[L1.     Beginner](https://github.com/Duck-Da-Bomb/Paper-Duck/wiki/L1.-Beginner)
+[L2.     Elementary](https://github.com/Duck-Da-Bomb/Paper-Duck/wiki/L2.-Elementary)
 ***
 
 ## Basic Rules
