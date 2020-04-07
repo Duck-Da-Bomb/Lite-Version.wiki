@@ -4,6 +4,10 @@ The level definitions below are offered to help you easily get started.
 [L1.     Beginner](https://github.com/Duck-Da-Bomb/Paper-Duck/wiki/L1.-Beginner)
 
 [L2.     Elementary](https://github.com/Duck-Da-Bomb/Paper-Duck/wiki/L2.-Elementary)
+
+[L3.     Intermediate](https://github.com/Duck-Da-Bomb/Paper-Duck/wiki/L3.-Intermediate)
+
+[L4.     Advanced](https://github.com/Duck-Da-Bomb/Paper-Duck/wiki/L4.-Advanced)
 ***
 
 ## Basic Game Rules
