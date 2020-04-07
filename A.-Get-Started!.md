@@ -26,6 +26,9 @@ The level definitions below are offered to help you easily get started.
 1. The float on the map are obstacles, duckies cannot go pass it. 
 
 
+***
+
+
 ### Tips* 
 * Bomb can as an obstacle.
 * User bomb can trigger opponent's **one** bomb that is next to it. 
