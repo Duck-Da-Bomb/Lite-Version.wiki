@@ -15,9 +15,10 @@ The level definitions below are offered to help you easily get started.
 5. Each player will control one mini character as the duck. 
 6. To move the duck, the player will use the cards to instruct the duck accordingly. 
 7. The player can place the bombs if bomb card is used.
-8. The duck cannot go pass the bomb nor other duck.
+8. Duck cannot go pass the bomb nor other duck.
 9. When bomb was **triggered**, any duck/s around the bomb will be **pushing back one step in the hex 6 sided direction** of the bomb exploded.
 10. Players cannot trigger other players' bomb. 
+11. The float on the map are obstacles, duckies cannot go pass it. 
 
 ### Tips* 
 * Bomb can as an obstacle.
