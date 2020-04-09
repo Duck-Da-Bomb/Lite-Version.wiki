@@ -12,26 +12,28 @@ The level definitions below are offered to help you easily get started.
 
 
 ## The Setup
-1. Shuffle and placed the deck **facing up** in position that all players can reach.
-1. Take out **"Move 2 steps"** card for each player as the first card.
-1. Always place 4 actions cards in the drafting area facing up in front of the deck. 
-1. Each players take turn to **choose their 2 cards on the table per turn** till they have **5 cards on hand**
+1. Give each player **1** _Move 2 Steps_ card.
+1. Shuffle and place the Deck **facing up** in an accessible location.
+1. Take **4** cards from the top of the Deck and place them beside the Deck. This is the Drafting Area. 
+1. Each time a card is drafted from the Drafting Area, replace the card with another from the top of the Deck.
+1. Each player takes turns taking **2** cards from the Drafting Area until every player is holding **5** cards.
 
 ## Basic Game Rules
-1. The player can only have a maximum of 5 cards (If the player has 4 cards on hand, he/she can only draft 1 more card.)
-1. After they have instructed the ducks with the cards, they can only draft 2 cards from the draft area.
-1. Duck cannot go pass the bomb nor other duck.
-1. When bomb was **triggered**, any duck/s around the bomb will be **pushing back one step in the hex 6 sided direction** of the bomb exploded.
-1. Players cannot trigger other players' bomb. 
-1. The float on the map are obstacles, duckies cannot go pass it. 
+1. Each player can hold a maximum of **5** cards.
+1. At the end of their turn, the player drafts **2** cards from the Drafting Area.
+1. When drafting, if a player is already holding **4** cards, they can only draft **1** card, if a player is already holding **5** cards, they cannot draft any cards.
+1. When moving, Ducks cannot pass through any space already occupied by Ducks or Bombs.
+1. The floating buoys on the map are obstacles, Ducks cannot move through them. 
+1. When Bombs are initialised, all Ducks adjacent to the Bomb will be pushed one step away from the Bomb.
+1. Players can only trigger Bombs planted by their own Ducks or cards. 
 
 
 ***
 
 
 ### Tips* 
-* Bomb can as an obstacle.
-* User bomb can trigger opponent's **one** bomb that is next to it. 
-* If there isn't any thing to represent as bombs, use a pencil to indicated bomb placed. Easer when it is tigger. Take note to use different colours to represent players bombs. 
-* Player can use all the 5 cards at each turn.
+* Bombs can act as obstacles.
+* Bombs can to used to trigger other Bombs, including those planted by another player. 
+* If you do not have any appropriate tokens, you may mark the space with a pencil instead. Use different colours or symbols to represent Bombs planted by different players. 
+* Players can use all **5** cards on their turn.
 
