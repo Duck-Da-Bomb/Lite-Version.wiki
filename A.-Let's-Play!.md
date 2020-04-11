@@ -1,4 +1,4 @@
-![](http://duckdabomb.com/manual/lite-version.png)
+![](http://duckdabomb.com/manual/lite-version-2.png)
 
 # Welcome onboard to the Duck Da Bomb family!
 The level definitions below are offered to help you easily get started.
