@@ -15,9 +15,9 @@ The level definitions below are offered to help you easily get started.
 
 ## The Setup
 
-[Watch it on Youtube] ![](http://duckdabomb.com/manual/youtube-thumbnail.png)
+![](http://duckdabomb.com/manual/youtube-thumbnail.png)
 
-(https://www.youtube.com/watch?v=feeAAJLSqjw)
+[Watch it on Youtube] (https://www.youtube.com/watch?v=feeAAJLSqjw)
 
 1. Give each player **1** _Move 2 Steps_ card.
 1. Shuffle and place the Deck **facing up** in an accessible location.
