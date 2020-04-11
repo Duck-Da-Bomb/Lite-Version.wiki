@@ -18,6 +18,7 @@ The level definitions below are offered to help you easily get started.
 3. With the old deck of poker cards, you can glue the cut out onto poker card if the paper is too thin. 
 4. **Prepare tokens to represent the duck and logic bombs respectively.**
 5. Each player will have 2 ducks and 10 logic bombs each.
+
 *Tips: LEGO pieces will make a good token. 
 
 ## The Setup
