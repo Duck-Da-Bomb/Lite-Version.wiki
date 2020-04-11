@@ -12,6 +12,9 @@ The level definitions below are offered to help you easily get started.
 
 
 ## The Setup
+
+[Watch it on Youtube](https://www.youtube.com/watch?v=feeAAJLSqjw)
+
 1. Give each player **1** _Move 2 Steps_ card.
 1. Shuffle and place the Deck **facing up** in an accessible location.
 1. Take **4** cards from the top of the Deck and place them beside the Deck. This is the Drafting Area. 
