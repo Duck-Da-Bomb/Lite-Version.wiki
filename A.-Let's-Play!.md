@@ -16,6 +16,7 @@ The level definitions below are offered to help you easily get started.
 ## The Setup
 
 ![](http://duckdabomb.com/manual/youtube-thumbnail.png)
+
 [Watch it on Youtube](https://www.youtube.com/watch?v=feeAAJLSqjw)
 
 1. Give each player **1** _Move 2 Steps_ card.
