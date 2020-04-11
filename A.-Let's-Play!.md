@@ -12,6 +12,12 @@ The level definitions below are offered to help you easily get started.
 [L4.     Advanced](https://github.com/Duck-Da-Bomb/Paper-Duck/wiki/L4.-Advanced)
 ***
 
+## The Preparation 
+1. Print out the PDF on the A4 size paper or art paper. There are 9 pages in total. 
+2. Cut out the cards and tiles accordingly. 
+3. With the old deck of poker cards, you can glue the cut out onto poker card if the paper is too thin. 
+4. Prepare 2 token to represent the duck while 10 tokens to represent the logic bomb. 
+*Tips: LEGO pieces will make a good token. 
 
 ## The Setup
 
